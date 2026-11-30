@@ -607,3 +607,163 @@ cite { font-style: italic; }
   }
   .program-list li { border-bottom: 1px solid var(--line); }
 }
+
+/* Fiftieth anniversary ribbon and page */
+.anniv-ribbon {
+  background: var(--white);
+  border-bottom: 1px solid var(--line);
+  text-align: center;
+}
+.anniv-ribbon a,
+p.anniv-ribbon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  margin: 0 auto;
+  padding: 0.2rem 1rem;
+  max-width: var(--max);
+  color: var(--charcoal);
+  text-decoration: none;
+  font-family: var(--display);
+  font-weight: 500;
+  font-size: 0.82rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.anniv-ribbon a:hover { color: var(--red); }
+p.anniv-ribbon[aria-current="page"] { color: var(--red-deep); }
+
+.anniv-hero {
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: 1.5rem 1rem 0.5rem;
+  text-align: center;
+}
+.anniv-mark {
+  width: min(22rem, 100%);
+  margin: 0 auto 1.1rem;
+}
+.anniv-hero h1 {
+  margin: 0 auto;
+  max-width: 16ch;
+  font-family: var(--display);
+  font-weight: 600;
+  font-size: clamp(1.7rem, 7vw, 2.6rem);
+  line-height: 1;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+.anniv-open {
+  margin: 0.7rem auto 0;
+  max-width: 32em;
+  font-size: 1.08rem;
+}
+.anniv-hero .source { margin-left: auto; margin-right: auto; }
+
+.anniv-section {
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: 1.75rem 1rem 0;
+}
+.anniv-section h2 {
+  margin: 0 0 0.4rem;
+  font-family: var(--display);
+  font-size: 1.45rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+.anniv-section .lead,
+.anniv-section p { max-width: 36em; }
+.anniv-section > p { margin: 0 0 0.7rem; }
+
+.timeline {
+  list-style: none;
+  margin: 1rem 0 0;
+  padding: 0;
+  border-left: 2px solid var(--red);
+}
+.timeline li {
+  padding: 0 0 1.35rem 1rem;
+}
+.timeline li:last-child { padding-bottom: 0; }
+.timeline h3 {
+  margin: 0 0 0.25rem;
+  font-family: var(--display);
+  font-size: 1.15rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--red-deep);
+}
+.timeline p { margin: 0 0 0.35rem; max-width: 36em; }
+.timeline .source { margin-top: 0.15rem; }
+
+.memories-call { padding-bottom: 2.25rem; }
+
+.memory-form {
+  margin: 0.8rem 0 0;
+  max-width: 32rem;
+  padding: 0;
+}
+.memory-form p { margin: 0 0 0.85rem; max-width: none; }
+.memory-form label {
+  display: block;
+  margin-bottom: 0.3rem;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+.memory-form input[type="text"],
+.memory-form input[type="email"],
+.memory-form input[type="file"],
+.memory-form textarea {
+  display: block;
+  width: 100%;
+  padding: 0.55rem 0.65rem;
+  border: 1px solid var(--charcoal);
+  background: var(--snow);
+  color: var(--charcoal);
+  font: inherit;
+}
+.memory-form textarea { min-height: 8rem; resize: vertical; }
+.memory-form button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0 1rem;
+  border: 0;
+  background: var(--line);
+  color: var(--ink);
+  font-family: var(--display);
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.memory-form input:disabled,
+.memory-form textarea:disabled,
+.memory-form button:disabled { cursor: not-allowed; }
+
+@media (min-width: 900px) {
+  .anniv-hero,
+  .anniv-section,
+  .anniv-ribbon a,
+  p.anniv-ribbon {
+    padding-left: 1.25rem;
+    padding-right: 1.25rem;
+  }
+  .anniv-mark { width: 26rem; }
+  .anniv-hero { padding-top: 2rem; }
+  .anniv-hero h1 { font-size: clamp(2.2rem, 3.4vw, 3rem); }
+  .timeline li {
+    display: grid;
+    grid-template-columns: 11.5rem 1fr;
+    column-gap: 1.25rem;
+    align-items: start;
+  }
+  .timeline h3 { padding-top: 0.15rem; }
+  .timeline p,
+  .timeline .source { grid-column: 2; }
+  .timeline h3 { grid-column: 1; }
+}
