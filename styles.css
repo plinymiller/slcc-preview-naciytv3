@@ -621,14 +621,14 @@ p.anniv-ribbon {
   justify-content: center;
   min-height: 44px;
   margin: 0 auto;
-  padding: 0.2rem 1rem;
+  padding: 0.25rem 1rem;
   max-width: var(--max);
   color: var(--charcoal);
   text-decoration: none;
   font-family: var(--display);
-  font-weight: 500;
-  font-size: 0.82rem;
-  letter-spacing: 0.08em;
+  font-weight: 600;
+  font-size: 0.98rem;
+  letter-spacing: 0.07em;
   text-transform: uppercase;
 }
 .anniv-ribbon a:hover { color: var(--red); }
