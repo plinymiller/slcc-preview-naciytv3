@@ -1033,3 +1033,32 @@ p.anniv-ribbon[aria-current="page"] { color: var(--red-deep); }
 @media (min-width: 900px) {
   .schedule-page { padding: 2rem 1.25rem 3rem; }
 }
+
+/* --- 50th page: newspaper clippings (draft) --- */
+.clip { margin: 0.7rem 0 0.4rem; max-width: 100%; }
+.clip-img {
+  display: block;
+  width: fit-content;
+  max-width: 100%;
+  padding: 0.4rem;
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--red);
+}
+.clip img { display: block; width: min(100%, var(--w, 40rem)); height: auto; }
+.clip figcaption { margin-top: 0.45rem; max-width: 36em; }
+.clip-cap { display: block; font-size: 0.95rem; line-height: 1.5; color: var(--charcoal); }
+.clip-lead { margin: 0.9rem 0 0; font-family: var(--display); font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; color: var(--red-deep); font-size: 0.95rem; }
+.clip-set { display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; align-items: flex-start; }
+.clip-set .clip { flex: 0 1 auto; }
+.clip .source a { display: inline-block; padding: 0.35rem 0; }
+.timeline.gallery li { padding-bottom: 1.75rem; }
+@media (max-width: 899px) {
+  .clip-img { overflow-x: auto; }
+  .clip img { min-width: min(var(--w, 40rem), 560px); }
+}
+@media (min-width: 900px) {
+  .timeline .clip,
+  .timeline .clip-set,
+  .timeline .clip-lead { grid-column: 2; }
+}
