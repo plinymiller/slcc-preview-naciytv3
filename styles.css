@@ -1163,7 +1163,7 @@ p.anniv-ribbon[aria-current="page"] { color: var(--red-deep); }
   text-transform: uppercase;
   color: var(--red-deep);
 }
-.welcome-seal { width: min(44vh, 70vw, 22rem); height: auto; }
+.welcome-seal { width: min(40vh, 70vw, 22rem); height: auto; }
 .welcome h1 {
   margin: 0;
   font-family: var(--display);
@@ -1189,6 +1189,7 @@ p.anniv-ribbon[aria-current="page"] { color: var(--red-deep); }
 }
 .welcome-doors a {
   display: grid;
+  align-content: start;
   gap: 0.2rem;
   padding: 1rem 1.1rem;
   border: 1px solid var(--line);
