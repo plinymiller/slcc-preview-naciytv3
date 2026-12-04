@@ -861,3 +861,118 @@ p.anniv-ribbon[aria-current="page"] { color: var(--red-deep); }
   font-size: 0.95rem;
   text-wrap: pretty;
 }
+
+/* 1987 Ice Show memorial page */
+.memorial {
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: 1.5rem 1rem 2.5rem;
+}
+
+.memorial-intro h1 {
+  margin: 0 0 0.7rem;
+  max-width: 16ch;
+  font-family: var(--display);
+  font-weight: 600;
+  font-size: clamp(1.7rem, 7vw, 2.5rem);
+  line-height: 1;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+
+.memorial-intro > p {
+  margin: 0 0 0.7rem;
+  max-width: 38em;
+  font-size: 1.08rem;
+}
+
+.memorial-intro .source,
+.memorial-intro .note-muted {
+  font-size: 0.9rem;
+}
+
+.note-muted {
+  margin: 0 0 0.7rem;
+  max-width: 38em;
+  color: var(--ink);
+}
+
+.clip,
+.stills-section,
+.combined-clip {
+  margin: 2.1rem 0 0;
+  padding-top: 1.4rem;
+  border-top: 1px solid var(--line);
+}
+
+.clip h2,
+.stills-section h2,
+.combined-clip h2 {
+  margin: 0 0 0.4rem;
+  font-family: var(--display);
+  font-size: 1.45rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+
+.clip p,
+.stills-section > p,
+.combined-clip p {
+  margin: 0 0 0.7rem;
+  max-width: 38em;
+}
+
+.clip-frame {
+  margin: 0.85rem 0 0.55rem;
+  max-width: 48rem;
+}
+
+.clip-frame video {
+  display: block;
+  width: 100%;
+  height: auto;
+  vertical-align: middle;
+  aspect-ratio: 4 / 3;
+  background: #111111;
+}
+
+.clip-caption {
+  margin: 0;
+  max-width: 38em;
+  font-size: 0.9rem;
+  color: var(--ink);
+}
+
+.stills {
+  list-style: none;
+  margin: 1rem 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem 1.1rem;
+}
+
+.stills figure { margin: 0; }
+
+.stills img {
+  width: 100%;
+  height: auto;
+  background: #111111;
+}
+
+.stills figcaption {
+  margin: 0.4rem 0 0;
+  font-size: 0.85rem;
+  color: var(--ink);
+  max-width: 28em;
+}
+
+@media (min-width: 700px) {
+  .stills { grid-template-columns: 1fr 1fr; }
+}
+
+@media (min-width: 900px) {
+  .memorial { padding: 2rem 1.25rem 3rem; }
+  .clip-frame { max-width: 52rem; }
+}
