@@ -1133,3 +1133,8 @@ p.anniv-ribbon[aria-current="page"] { color: var(--red-deep); }
   .page-ice-show .header-inner { flex-wrap: nowrap; }
 }
 .footer-nav a[aria-current="page"] { text-decoration: none; font-weight: 600; }
+
+/* Schedule: long menu wraps under the 80px seal */
+@media (min-width: 900px) {
+  .page-seal-wrap .header-inner { flex-wrap: wrap; }
+}
