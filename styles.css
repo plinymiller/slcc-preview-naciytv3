@@ -615,6 +615,7 @@ cite { font-style: italic; }
   text-align: center;
 }
 .anniv-ribbon a,
+.anniv-ribbon span,
 p.anniv-ribbon {
   display: flex;
   align-items: center;
