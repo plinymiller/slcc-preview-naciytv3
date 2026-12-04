@@ -783,7 +783,7 @@ p.anniv-ribbon[aria-current="page"] { color: var(--red-deep); }
   margin: 0 0 0.6rem;
   text-wrap: balance;
 }
-.shop-hero .lead { margin: 0 0 0.75rem; max-width: 65ch; text-wrap: pretty; }
+.shop-hero .lead { margin: 0 0 0.75rem; max-width: 54ch; text-wrap: pretty; }
 .shop-grid {
   max-width: var(--max);
   margin: 0 auto 3rem;
@@ -854,7 +854,7 @@ p.anniv-ribbon[aria-current="page"] { color: var(--red-deep); }
   font-size: 0.9rem;
 }
 .shop-note {
-  max-width: 65ch;
+  max-width: 54ch;
   margin: 0 auto 3rem;
   padding: 0 1.25rem;
   color: var(--ink);
