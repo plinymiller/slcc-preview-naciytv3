@@ -1062,3 +1062,26 @@ p.anniv-ribbon[aria-current="page"] { color: var(--red-deep); }
   .timeline .clip-set,
   .timeline .clip-lead { grid-column: 2; }
 }
+
+/* 1987 Ice Show: 50th seal in the header (this page only) */
+.brand-mark.brand-mark-50th {
+  width: 72px;
+  height: 72px;
+}
+.page-ice-show .brand {
+  flex: 0 0 auto;
+}
+.page-ice-show .brand-name,
+.page-ice-show .brand-place {
+  white-space: nowrap;
+}
+@media (min-width: 900px) {
+  .brand-mark.brand-mark-50th {
+    width: 80px;
+    height: 80px;
+  }
+  /* Let the nav wrap under the brand so the 80px seal does not crush the wordmark. */
+  .page-ice-show .header-inner {
+    flex-wrap: wrap;
+  }
+}
