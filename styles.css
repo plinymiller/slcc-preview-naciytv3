@@ -996,8 +996,11 @@ p.anniv-ribbon[aria-current="page"] { color: var(--red-deep); }
 }
 .schedule-page .lede {
   margin: 0 0 0.7rem;
-  max-width: 38em;
+  max-width: 34rem;
   font-size: 1.08rem;
+}
+.schedule-page .note-muted {
+  max-width: 34rem;
 }
 .schedule-page .note-muted a { font-weight: 600; }
 .schedule-page rink-schedule {
@@ -1023,7 +1026,7 @@ p.anniv-ribbon[aria-current="page"] { color: var(--red-deep); }
   letter-spacing: 0.03em;
   text-transform: uppercase;
 }
-.schedule-facts p { margin: 0; max-width: 38em; }
+.schedule-facts p { margin: 0; max-width: 34rem; }
 @media (min-width: 700px) {
   .schedule-facts { grid-template-columns: 1fr 1fr 1fr; }
 }
