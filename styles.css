@@ -1085,3 +1085,12 @@ p.anniv-ribbon[aria-current="page"] { color: var(--red-deep); }
     flex-wrap: wrap;
   }
 }
+
+/* 1987 Ice Show: same 50th seal in the footer, on a white disc so it reads like the header on the dark footer */
+.footer-brand img.footer-seal {
+  width: 132px;
+  height: 132px;
+  padding: 6px;
+  background: var(--white);
+  border-radius: 50%;
+}
