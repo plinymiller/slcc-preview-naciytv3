@@ -976,3 +976,57 @@ p.anniv-ribbon[aria-current="page"] { color: var(--red-deep); }
   .memorial { padding: 2rem 1.25rem 3rem; }
   .clip-frame { max-width: 52rem; }
 }
+
+
+/* Schedule & Ice Time — drop-in week view and request form */
+.schedule-page {
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: 1.5rem 1rem 2.5rem;
+}
+.schedule-page h1 {
+  margin: 0 0 0.7rem;
+  max-width: 16ch;
+  font-family: var(--display);
+  font-weight: 600;
+  font-size: clamp(1.7rem, 7vw, 2.5rem);
+  line-height: 1;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+.schedule-page .lede {
+  margin: 0 0 0.7rem;
+  max-width: 38em;
+  font-size: 1.08rem;
+}
+.schedule-page .note-muted a { font-weight: 600; }
+.schedule-page rink-schedule {
+  display: block;
+  margin: 1.25rem 0 2rem;
+  --rs-accent: var(--red);
+  --rs-font: var(--sans);
+  --rs-heading-font: var(--display);
+  --rs-radius: 4px;
+}
+.schedule-facts {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem 1.5rem;
+  padding: 1.5rem 0 0;
+  border-top: 1px solid var(--line);
+}
+.schedule-facts h2 {
+  margin: 0 0 0.35rem;
+  font-family: var(--display);
+  font-size: 1.25rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+.schedule-facts p { margin: 0; max-width: 38em; }
+@media (min-width: 700px) {
+  .schedule-facts { grid-template-columns: 1fr 1fr 1fr; }
+}
+@media (min-width: 900px) {
+  .schedule-page { padding: 2rem 1.25rem 3rem; }
+}
