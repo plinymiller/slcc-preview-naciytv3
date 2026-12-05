@@ -1254,3 +1254,51 @@ p.anniv-ribbon[aria-current="page"] { color: var(--red-deep); }
 .page-article .clip-img img { width: 100%; max-width: 100%; }
 .page-article .clip figcaption { max-width: 44rem; }
 .page-article .clip-cap { margin: 0.35rem 0 0.6rem; }
+
+/* 1987 ice show: Winter Carnival court */
+.court-table {
+  width: 100%;
+  max-width: 36rem;
+  margin: 0.7rem 0 1.15rem;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+.court-table caption {
+  caption-side: top;
+  text-align: left;
+  margin: 0 0 0.45rem;
+  font-family: var(--display);
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--red-deep);
+  font-size: 0.95rem;
+}
+.court-table th,
+.court-table td {
+  padding: 0.4rem 0.75rem 0.4rem 0;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+  vertical-align: top;
+}
+.court-table thead th {
+  font-family: var(--display);
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  color: var(--ink);
+  border-bottom: 2px solid var(--red);
+}
+.court-table tbody th[scope="row"] {
+  font-weight: 600;
+  width: 9.25rem;
+  white-space: nowrap;
+  padding-right: 1rem;
+}
+@media (max-width: 399px) {
+  .court-table { font-size: 0.9rem; }
+  .court-table th,
+  .court-table td { padding: 0.38rem 0.5rem 0.38rem 0; }
+  .court-table tbody th[scope="row"] { width: auto; white-space: normal; padding-right: 0.7rem; }
+}
