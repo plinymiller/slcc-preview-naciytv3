@@ -872,13 +872,27 @@ p.anniv-ribbon[aria-current="page"] { color: var(--red-deep); }
 
 .memorial-intro h1 {
   margin: 0 0 0.7rem;
-  max-width: 16ch;
+  max-width: none;
   font-family: var(--display);
   font-weight: 600;
   font-size: clamp(1.7rem, 7vw, 2.5rem);
   line-height: 1;
   letter-spacing: 0.02em;
   text-transform: uppercase;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.28em;
+}
+.memorial-intro h1 .title-show { display: block; }
+.memorial-intro h1 .title-dedication {
+  display: block;
+  font-size: clamp(0.95rem, 3.6vw, 1.28rem);
+  font-weight: 500;
+  line-height: 1.15;
+  letter-spacing: 0.04em;
+  max-width: none;
+  text-wrap: nowrap;
 }
 
 .memorial-intro > p {
