@@ -853,26 +853,88 @@ exports.init = init;
       templateToggleAltShow = "Show password",
       templateToggleAltHide = "Hide password",
       isRememberEnabled = true,
-      staticryptConfig = {"staticryptEncryptedMsgUniqueVariableName":"767e39ae7865c005ed6b8235fb12d18380ea76865d2cac8e4dcee2508b75e25370f73e4750818b104db03e33f9535a1ae04bc8f66322c931be93e43ea7a8ecc6be526a261712a29a69fc697ceb9775e3e61cbf8e0ca40e08e746801086d50aefa27d2362f48fba47022cf41b91fe936a793e3466941a885ad554c38a67e5da94e930c4c4c93681cc2e7483eb5ababdca0ff468c379bab33f7fe074eddeabf00037bf2af4b893d844b8da5d2015d19c4d5e1db9587b4bed67a6e8d80527023e665cd497aaa4da10783ce6343577f9c3d2d11833cbe8c0909b1a54fb79e25df686fed3ae04fdc1f8ac4240e580acb922856d2a8cedf0f7d993eb8b805b2e061d695a86442ffb26c0d06814eba8e9c451bc5549fd7439f073dfaf3bdab7358c54c95be9a2059d1f8266e6583df2cbfe02dfa40199f42f4871f517a296ee64ffad3b68a566d4b6ac7829fd18c801f6f47a2e9afe755434578e362a473be2e62494332945d2bf406ce6643133213db34e13ad0e90fca8e653fdfeb512d7deb6fc5edd6f5bf71c385f82154160551ed8e2e931820ce724aa3d02316298bc206d286ef8babe28548327d46d3056b4404185fd5f8db6438824fd49c15b77fdfcaceaf59f57d34adca6f4e3efc9036acf8004251be6703458f3941ad99b83826265b5a451cee9cb772cfaf4edd95acf0cfd8e69593c7595ca5d42ea726c77450b23914d492cd623585345d552dd0f65d6f3ff60bf9676dd4146f8d0f35d4676542f3d28beaac3c38431cc0f35909b45ea0be2d8fcbad44e1b3fe8b8020b634f23cc8c174b82c3119e78924368c47e97dd6bdab9d4f86f28db99e89105ccf3e300c0e5a803fb427e398fc74d023096fd2611fbf68af72d55720de2183db223aa5404c91fe1b0f6c727097a1f06d253ddd6019d26f98ba0675a2d40bccf3f6cb6a809abf37748ab4f7d4b98e6318cb628dfc7fcf5a46620d9bb49e6ce1fc67487d3c9457de23ef858f92cfa66b5fc642f35ee0fe404bf29cffb1c2148e81bc462a26cd3e9fb66371ed040752a28635047126fd808477dabef6b1998c3a9c023e874337429ebe94fd6d71e5c8df1d0e443bc1e55e66930bd25671301c809b1958c66200c05ae4d9e02ef9c15f01a5f68c4a1cf7f148f3ff9e257ab5d1af620a12ae3e4e1d34e1cf2973166d950ec4cd3fffeb9474b161940b3ed91122b423e20105f3c18641e35fec71ebeb9aff588a3d61de83541b239b390c286cd6691102ee37d35b5912b9f6573770fd06cf2f8cc4c1bbca985fb4613ea02d6f20eeff2e4c0ee971a765c66f118c2b9995bdab0b162724125337b6eb1781b094fd9fd212fba304a9f1b94","isRememberEnabled":true,"rememberDurationInDays":0,"staticryptSaltUniqueVariableName":"4603d395f18853b0decc4b9c5018d3c4"};
+      staticryptConfig = {"staticryptEncryptedMsgUniqueVariableName":"b66bcecef3fe5682422f5b5c6648ed231b94d4985779034a9bfe3346e4484a555b843e9871f356ac8e389abe55bb55f4b7908b8015a7682049eaf5b1e5c3645867d661fa3bd81d9cf13b2b88c0a55840c79f6a887e1d2f4f07f5e654cb200322bbbfb1f065e5552f602bd8a19b81e2c7ef12d44129cfd51e5b9a3656df18d1f5f78c99150ecef3eda67913c4a8b973368edf81ddbe181c4aed7467d2e018858f74230566510f17d4697bfb5f619c44dd9711217b9cf815457b97609f8d9b1b213d54440b21d57d318109684d32d3b816f16b65d2c269649afb6af1839f0a6f409a62666384710b5f107e40db11e48a2c76e2d3eea973ad7e611b26406668e40e6c01d33774d6c6114d74f5f921c24df3cc499bc673f6eec9aa8e6c55a7e3cca02f5326a7cbec60a10e80a78e2d2d0e4b292266ad4685c0ea4ec3b79f571f0650652ed7f3dd55e3e0131b9ef62f4fbcffcb80dada47eeb02e04f006a50158aefb7bbbe290746bc1b4e3da03f494e0205fab32bac3ac9d2a38e41cd1c748a722300c8681e89502d71d18a85798afe152422d4774a71aab1da1d10f714fe4b47e932eabfbd46bf8a5b6e75f2d38d3cbce1723a1ac0c8c32712c2ae3dac7716e46cd478cf7ba2137f97df0605d8dc9e410ae68702bc8570103d3653c1aad61853c02afa390ec03c4d4bfb3feec25b580310298003b8338f25155f6e243701ce9ab362b6232f4fea9ef15c31b1a7ecbc41e0b58da33d48f85cd4dba1bf6e927d3ffe91e0af4adf4b9211281de797ddb98f6d70591d11261ff1c871cdf91e4ecd7c22299f015ee934089c845542e19c44ac13cbb515770c3293661c50f13e3e760c06736755ce039512e8283c5c80210bac0fcdc7b6115cbc1f42728027bc497d5d44d28602029f7f2afa47c4d3f04dd042bca010518780420c25ff0d0ac56b189e86bfb376a0fa97342df5c3c992d7c0e9fbf32196ab5f00028c5d9ca09bdd52101293b43b25a623a6d8c1aa46f84b6d19b8c42d2f299e3835a4c8e8b7a56608c7c77f23cc57a7e7745c717bc831882a7b005a284ec43272b35c05c5e9fdaba2c9bd2115bff5fe6b0acc92e6d4290623033deb611f0c081cc7a162a87ad4e01841e44f16f5e996cf4dd1066f53951b005f89c7ffed2801819fe6f944f25fb079d404d9eb10b63c7bfea665f4b67cc59a663c46035ba093b54c3f0b90876a9a302e98618a8d86e76c59f89c3ef64dc618df6713554b1266cb87e4c25daca1f8a1aff5c3d7b9a239b8f9b6e9bb6f01b3ebb66db6d6d3aa1babe40e8eaac6998fa5d58e3d67d47307a9fc86714c5c28f4c880a248351732e220a1a9e3c14db9a5134eeb9","isRememberEnabled":true,"rememberDurationInDays":30,"staticryptSaltUniqueVariableName":"4603d395f18853b0decc4b9c5018d3c4"};
+
+    const REMEMBER_DAYS = 30;
+    const PASS_KEY = "slcc_preview_v2_passphrase";
+    const EXP_KEY = "slcc_preview_v2_expiration";
+    const OLD_KEYS = ["slcc_preview_passphrase", "slcc_preview_expiration"];
+
+    function cookieSuffix(maxAge) {
+      return "; path=/; SameSite=Lax; Secure" + (typeof maxAge === "number" ? "; max-age=" + maxAge : "");
+    }
+    function writeCookie(name, value, maxAge) {
+      document.cookie = name + "=" + encodeURIComponent(value) + cookieSuffix(maxAge);
+    }
+    function readCookie(name) {
+      const parts = document.cookie ? document.cookie.split("; ") : [];
+      for (const part of parts) {
+        const i = part.indexOf("=");
+        if (i > 0 && part.slice(0, i) === name) return decodeURIComponent(part.slice(i + 1));
+      }
+      return null;
+    }
+    function clearCookie(name) {
+      document.cookie = name + "=; path=/; SameSite=Lax; Secure; max-age=0";
+    }
+    function persistUnlock(hashedPassword) {
+      const exp = String(Date.now() + REMEMBER_DAYS * 24 * 60 * 60 * 1000);
+      const maxAge = REMEMBER_DAYS * 24 * 60 * 60;
+      try {
+        localStorage.setItem(PASS_KEY, hashedPassword);
+        localStorage.setItem(EXP_KEY, exp);
+      } catch (e) {}
+      writeCookie(PASS_KEY, hashedPassword, maxAge);
+      writeCookie(EXP_KEY, exp, maxAge);
+    }
+    function readUnlock() {
+      let hashed, exp;
+      try {
+        hashed = localStorage.getItem(PASS_KEY);
+        exp = localStorage.getItem(EXP_KEY);
+      } catch (e) {}
+      if (!hashed) hashed = readCookie(PASS_KEY);
+      if (!exp) exp = readCookie(EXP_KEY);
+      return { hashed, exp };
+    }
+    function clearUnlock() {
+      try {
+        localStorage.removeItem(PASS_KEY);
+        localStorage.removeItem(EXP_KEY);
+        for (const k of OLD_KEYS) localStorage.removeItem(k);
+      } catch (e) {}
+      clearCookie(PASS_KEY);
+      clearCookie(EXP_KEY);
+      for (const k of OLD_KEYS) clearCookie(k);
+    }
 
     const templateConfig = {
-      rememberExpirationKey: "slcc_preview_expiration",
-      rememberPassphraseKey: "slcc_preview_passphrase",
+      rememberExpirationKey: EXP_KEY,
+      rememberPassphraseKey: PASS_KEY,
       replaceHtmlCallback: null,
-      clearLocalStorageCallback: null,
+      clearLocalStorageCallback: clearUnlock,
     };
 
     const staticrypt = staticryptInitiator.init(staticryptConfig, templateConfig);
 
     window.onload = async function () {
-      const { isSuccessful } = await staticrypt.handleDecryptOnLoad();
+      const stored = readUnlock();
+      if (stored.exp && Date.now() > parseInt(stored.exp, 10)) {
+        clearUnlock();
+      }
+      let { isSuccessful } = await staticrypt.handleDecryptOnLoad();
+      if (!isSuccessful) {
+        const again = readUnlock();
+        if (again.hashed && (!again.exp || Date.now() <= parseInt(again.exp, 10))) {
+          const r = await staticrypt.handleDecryptionOfPageFromHash(again.hashed, true);
+          isSuccessful = r.isSuccessful;
+          if (!isSuccessful) clearUnlock();
+        }
+      }
       if (!isSuccessful) {
         document.getElementById("staticrypt_loading").classList.add("hidden");
         document.getElementById("staticrypt_content").classList.remove("hidden");
         document.getElementById("staticrypt-password").focus();
-        if (isRememberEnabled) {
-          document.getElementById("staticrypt-remember-label").classList.remove("hidden");
-        }
       }
     };
 
@@ -900,8 +962,10 @@ exports.init = init;
       err.hidden = true;
       err.textContent = "";
       const password = document.getElementById("staticrypt-password").value;
-      const isRememberChecked = document.getElementById("staticrypt-remember").checked;
-      const { isSuccessful } = await staticrypt.handleDecryptionOfPage(password, isRememberChecked);
+      const { isSuccessful, hashedPassword } = await staticrypt.handleDecryptionOfPage(password, true);
+      if (isSuccessful && hashedPassword) {
+        persistUnlock(hashedPassword);
+      }
       if (!isSuccessful) {
         err.textContent = templateError;
         err.hidden = false;
