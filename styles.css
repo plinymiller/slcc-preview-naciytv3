@@ -1238,10 +1238,19 @@ p.anniv-ribbon[aria-current="page"] { color: var(--red-deep); }
 }
 
 /* Founders page */
-.founder { display: grid; gap: 1.25rem; margin: 2rem 0 0; padding-top: 1.4rem; border-top: 1px solid var(--line); }
+.founder { position: relative; display: grid; gap: 1.25rem; margin: 2rem 0 0; padding-top: 1.4rem; border-top: 1px solid var(--line); }
+.founder > #phil-lalonde { position: absolute; width: 0; height: 0; overflow: hidden; }
 .founder-photo { display: grid; place-content: center; text-align: center; aspect-ratio: 4 / 5; max-width: 220px; background: var(--snow); border: 1px dashed var(--line); color: var(--ink); font-family: var(--display); letter-spacing: 0.04em; text-transform: uppercase; font-size: 0.95rem; }
 .founder-photo span { font-family: var(--sans); text-transform: none; letter-spacing: 0; font-size: 0.85rem; }
 .founder h2 { margin: 0 0 0.5rem; font-family: var(--display); font-size: 1.6rem; font-weight: 600; letter-spacing: 0.03em; text-transform: uppercase; }
 @media (min-width: 700px) { .founder { grid-template-columns: 220px 1fr; align-items: start; } }
 @media (min-width: 700px) { .welcome-doors { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (min-width: 1000px) { .welcome-doors { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+
+/* 1987 ADE article page */
+.ade-clip { margin-top: 0.4rem; }
+.ade-clip .masthead-strip { display: block; width: min(100%, 42rem); height: auto; margin: 0 0 1rem; background: #fff; }
+.page-article .clip-img { max-width: min(100%, 44rem); }
+.page-article .clip-img img { width: 100%; max-width: 100%; }
+.page-article .clip figcaption { max-width: 44rem; }
+.page-article .clip-cap { margin: 0.35rem 0 0.6rem; }
