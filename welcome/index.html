@@ -88,6 +88,7 @@ body.staticrypt-body {
   text-decoration: none;
 }
 .brand img { width: 44px; height: auto; }
+.brand .brand-seal { width: 72px; height: 72px; margin-left: auto; flex: none; }
 .brand-name {
   display: block;
   font-family: var(--display);
@@ -220,6 +221,7 @@ body.staticrypt-body {
           <span class="brand-name">Saranac Lake Civic Center</span>
           <span class="brand-place">Saranac Lake, New York</span>
         </span>
+        <img class="brand-seal" src="/slcc-preview-naciytv3/assets/50th-seal-with-50-160.webp" width="72" height="72" alt="50th anniversary, 1977 to 2027">
       </a>
       <div class="panel">
         <h1>Sign in to the draft</h1>
@@ -908,10 +910,19 @@ exports.init = init;
       for (const k of OLD_KEYS) clearCookie(k);
     }
 
+    const WELCOME_URL = "/slcc-preview-naciytv3/welcome/";
+    const onWelcome = /\/welcome\/(index\.html)?$/.test(window.location.pathname);
+    let goToWelcome = false;
+
     const templateConfig = {
       rememberExpirationKey: EXP_KEY,
       rememberPassphraseKey: PASS_KEY,
-      replaceHtmlCallback: null,
+      replaceHtmlCallback: function (plainHTML) {
+        // After a typed sign-in we go to the welcome page instead of drawing this one.
+        if (goToWelcome) return;
+        document.write(plainHTML);
+        document.close();
+      },
       clearLocalStorageCallback: clearUnlock,
     };
 
@@ -962,10 +973,16 @@ exports.init = init;
       err.hidden = true;
       err.textContent = "";
       const password = document.getElementById("staticrypt-password").value;
+      goToWelcome = !onWelcome;
       const { isSuccessful, hashedPassword } = await staticrypt.handleDecryptionOfPage(password, true);
       if (isSuccessful && hashedPassword) {
         persistUnlock(hashedPassword);
       }
+      if (isSuccessful && goToWelcome) {
+        window.location.replace(WELCOME_URL);
+        return;
+      }
+      goToWelcome = false;
       if (!isSuccessful) {
         err.textContent = templateError;
         err.hidden = false;
